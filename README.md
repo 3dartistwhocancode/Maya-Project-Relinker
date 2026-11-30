@@ -4,6 +4,9 @@
 
 Move a Maya project between macOS and Windows without manually reconnecting every supported reference, texture and Alembic cache. Built for artists who carry their projects on USB drives, portable SSDs and HDDs, or move them to another drive or network share.
 
+<p align="center">
+  <img src="./cross_platform_maya_path_relinker.png" width="650" alt="Cross-platform external drive path mapping">
+</p>
 ## The problem
 
 The same external drive can have different absolute paths on different computers. Maya scenes may retain the path from the computer on which they were saved, even though the assets still exist on the connected drive.
@@ -42,7 +45,9 @@ mpr.show()
 ```
 
 Alternatively open the Python file in the Script Editor and execute the entire script. To reload an updated module, use `import importlib; importlib.reload(mpr); mpr.show()`.
-
+<p align="center">
+  <img src="./maya_ui.png" width="800" alt="Maya Project Relinker user interface">
+</p>
 ## Quick start: external SSD from Mac to Windows
 
 1. Make an independent backup of the entire project before editing. Work on a copy when possible. Connect the external drive and confirm the current computer can read/write it.
